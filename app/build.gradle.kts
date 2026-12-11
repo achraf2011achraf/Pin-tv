@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pintv.app"
+        applicationId = "com.achraf.pintv"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
