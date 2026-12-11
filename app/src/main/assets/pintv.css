@@ -1,0 +1,41 @@
+/* PinTV — styles injected into pinterest.com */
+
+/* Remote-control focus on the selected pin */
+.pintv-focus {
+  outline: 4px solid #E60023 !important;
+  outline-offset: 4px !important;
+  border-radius: 18px !important;
+  box-shadow: 0 0 0 8px rgba(230, 0, 35, .22), 0 14px 44px rgba(230, 0, 35, .45) !important;
+  transform: scale(1.035);
+  transition: transform .18s ease, box-shadow .18s ease;
+  position: relative;
+  z-index: 5;
+}
+
+/* No scrollbars on a TV */
+html, body { scrollbar-width: none !important; }
+::-webkit-scrollbar { display: none !important; }
+
+/* Hide "get the app" banners. Pinterest renames these often:
+   if a banner shows up, find its data-test-id and add it here. */
+[data-test-id*="app-upsell" i],
+[data-test-id*="appupsell" i],
+[data-test-id*="open-in-app" i],
+[data-test-id*="openinapp" i],
+[data-test-id="bottom-right-upsell"],
+[data-test-id="giftWrap"] {
+  display: none !important;
+}
+
+/* Dark-mode fallback for TVs whose WebView can't darken pages itself */
+html.pintv-dark {
+  filter: invert(1) hue-rotate(180deg) !important;
+  background: #fff !important;
+}
+html.pintv-dark img,
+html.pintv-dark video,
+html.pintv-dark picture,
+html.pintv-dark canvas,
+html.pintv-dark [style*="background-image"] {
+  filter: invert(1) hue-rotate(180deg) !important;
+}

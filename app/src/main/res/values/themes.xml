@@ -1,0 +1,10 @@
+<resources>
+    <color name="pintv_bg">#FF0B0B10</color>
+    <style name="Theme.PinTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pintv_bg</item>
+        <item name="android:colorBackground">@color/pintv_bg</item>
+        <item name="android:statusBarColor">@color/pintv_bg</item>
+        <item name="android:navigationBarColor">@color/pintv_bg</item>
+        <item name="android:colorAccent">#FFE60023</item>
+    </style>
+</resources>
